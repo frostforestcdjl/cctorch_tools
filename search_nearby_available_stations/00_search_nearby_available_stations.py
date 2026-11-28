@@ -73,8 +73,7 @@ def get_args_parser():
         "--stations_csv",
         type=str,
         default=(
-            "/Users/chrisdingjyunlin/Documents/3. Academic/"
-            "Projects_UCB/Cal_EQ_dvv_M5up/txt/stations.csv"
+            "stations.csv"
         ),
         help="Path to station metadata CSV.",
     )
@@ -83,8 +82,7 @@ def get_args_parser():
         "--eq_csv",
         type=str,
         default=(
-            "/Users/chrisdingjyunlin/Documents/3. Academic/"
-            "Projects_UCB/Cal_EQ_dvv_M5up/txt/Cal_EQ_M5up.csv"
+            "Cal_EQ_M5up.csv"
         ),
         help="Path to earthquake catalog CSV.",
     )
