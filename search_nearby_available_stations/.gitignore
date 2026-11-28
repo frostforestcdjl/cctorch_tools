@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# AWS availability cache
+cache_aws_availability/
+
+# Generated analysis outputs
+output_availability/
+
+# macOS
+.DS_Store
+._*
+
+# IDE
+.vscode/
+.idea/
