@@ -1,0 +1,11 @@
+numpy
+pandas>=2.0
+matplotlib
+pyproj
+tqdm
+fsspec
+s3fs
+gcsfs
+obspy
+scipy
+scikit-learn
